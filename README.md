@@ -46,3 +46,4 @@ git push -u origin main
 
 - This is a frontend demo / prototype, not a production tracking backend.
 - It uses local mock data for charts, campaign rows, and Meta placement/ad drilldowns.
+# JohnTrack
